@@ -19,7 +19,7 @@ Platformu kullanmadan önce bağlantıların doğruluğunu,
 kullanım koşullarını ve yasal durumunu kontrol ediniz.
 </p>
 
-<a href="GIRIS_URL_BURAYA">
+<a href="https://t2m.co/Grandbonusal">
 <img src="https://img.shields.io/badge/GRANDPASHABET-GİRİŞ%20İÇİN%20TIKLA-D4AF37?style=for-the-badge"
 alt="Grandpashabet Giriş">
 </a>
